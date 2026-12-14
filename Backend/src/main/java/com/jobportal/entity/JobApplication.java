@@ -116,9 +116,8 @@ public class JobApplication {
         return coverLetter;
     }
 
-    public JobApplication setCoverLetter(String coverLetter) {
+    public void setCoverLetter(String coverLetter) {
         this.coverLetter = coverLetter;
-        return this;
     }
 
     public ApplicationStatus getStatus() {

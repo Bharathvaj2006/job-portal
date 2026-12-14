@@ -11,4 +11,10 @@ public interface JobRepository
         extends JpaRepository<Job, Long>, JpaSpecificationExecutor<Job> {
     Page<Job> findByRecruiterId(Long recruiterId, Pageable pageable);
     long countByStatus(JobStatus status);
+    long countByRecruiter_Id(Long recruiterId);
+
+    long countByRecruiter_IdAndStatus(
+            Long recruiterId,
+            JobStatus status
+    );
 }

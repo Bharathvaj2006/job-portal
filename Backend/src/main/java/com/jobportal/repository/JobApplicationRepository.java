@@ -31,4 +31,11 @@ public interface JobApplicationRepository
             Pageable pageable
     );
     long countByStatus(ApplicationStatus status);
+
+    long countByJob_Recruiter_Id(Long recruiterId);
+
+    long countByJob_Recruiter_IdAndStatus(
+            Long recruiterId,
+            ApplicationStatus status
+    );
 }
